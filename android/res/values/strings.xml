@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">Brainrot Brake service</string>
+    <string name="service_desc">Detects short-video apps in the foreground and counts scrolling time so Brainrot Brake can buzz your Pebble. Never reads screen content, never injects gestures.</string>
+    <string name="subtitle">Anti-brainrot brake for Pebble · v%1$s</string>
+    <string name="guide_title">First-time setup (tap in order; status refreshes on return)</string>
+    <string name="step1_title">① Allow restricted settings</string>
+    <string name="step1_desc">Open app info → ⋮ top-right → Allow restricted settings (required when Honor blocks accessibility)</string>
+    <string name="step2_title">② Enable accessibility service</string>
+    <string name="step2_desc">Turn on “Brainrot Brake service” in Accessibility settings</string>
+    <string name="step3_title">③ Battery unrestricted</string>
+    <string name="step3_desc">Disable battery optimization so the timer is not killed in background</string>
+    <string name="step4_title">④ Notification permission</string>
+    <string name="step4_desc">Buzz alerts + keep-alive service need notifications; also allow mirroring to your Pebble</string>
+    <string name="step5_title">⑤ Startup management (Honor/Huawei)</string>
+    <string name="step5_desc">Find Brainrot Brake → turn OFF “Auto-manage”, turn ON “Allow auto-start / linked start / background activity”</string>
+    <string name="go_settings">Set up ›</string>
+    <string name="guide_note">Also lock this app in Recents. If accessibility is blocked after reinstalling, redo from ①.</string>
+    <string name="brake_title">BRAINROT BRAKE 🧠🛑</string>
+    <string name="brake_desc">Continuous short-video session buzzes your Pebble hard. Daily budget used up = friction overlay; unlock +5 min by long-pressing SELECT in the Brainrot Brake watch app. Covers Douyin, Kuaishou, TikTok, Instagram, YouTube, Facebook.</string>
+    <string name="brake_enable">Enable Brainrot Brake</string>
+    <string name="bibi_enable">Bibi beep (phone speaker fallback)</string>
+    <string name="vibe_title">Watch vibration pattern (firmware)</string>
+    <string name="vibe_short">Short</string>
+    <string name="vibe_long">Long</string>
+    <string name="vibe_double">Double</string>
+    <string name="vibe_note">Applies while the watch app is open (threshold ×3, budget used up ×5). In background, mirrored notifications follow your firmware notification pattern.</string>
+    <string name="brake_threshold">Buzz after continuous minutes</string>
+    <string name="brake_budget">Daily budget minutes</string>
+    <string name="brake_save">SAVE</string>
+    <string name="brake_saved">Saved ✓</string>
+    <string name="brake_lang">中文 / English</string>
+    <string name="brake_today">Today %1$d / %2$d min · %3$d swipes · session %4$d min</string>
+    <string name="status_title">Status</string>
+    <string name="status_acc">Accessibility service</string>
+    <string name="status_server">Local command service</string>
+    <string name="status_cmds">Commands received</string>
+    <string name="usage_title">How it works</string>
+    <string name="usage_body">Just scroll — no need to open the watch app. At the threshold your Pebble buzzes hard (and the phone beeps if Bibi is on). Budget used up: friction overlay. Want 5 more minutes? Open Brainrot Brake on the watch and long-press SELECT for 3 s. Hands off the phone.</string>
+    <string name="diag_title">Diagnostics</string>
+    <string name="on">On ✓</string>
+    <string name="off">Off ✗</string>
+    <string name="running">Running · </string>
+    <string name="cmd_unit"> cmds</string>
+    <string name="done">Done ✓</string>
+    <string name="go_unrestrict">Unrestrict ›</string>
+    <string name="go_enable">Enable ›</string>
+    <string name="exempt">Exempt ✓</string>
+    <string name="allowed">Allowed ✓</string>
+    <string name="go_allow">Allow ›</string>
+    <string name="notif_channel">Brainrot Brake keep-alive</string>
+    <string name="notif_title">Brainrot Brake is running</string>
+    <string name="notif_text">Watching your scroll time — tap to launch on watch</string>
+</resources>
