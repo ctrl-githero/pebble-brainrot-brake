@@ -73,3 +73,7 @@ Enjoying Brainrot Brake? [Buy me a coffee](https://ko-fi.com/caliperman) ☕
 - PebbleKit2 提供手表应用拉起；参考 [Pebble Mouse](https://github.com/TheBart91)（TheBart91）的伴侣 + pkjs 回环路线（经 ScrollPad）。
 
 觉得好用？[请我喝杯咖啡](https://ko-fi.com/caliperman) ☕
+
+## User guide / 使用说明
+
+📄 [Brainrot Brake Guide (EN + 中文， PDF)](docs/Brainrot-Brake-Guide.pdf)
