@@ -51,4 +51,8 @@
     <string name="notif_channel">Brainrot Brake keep-alive</string>
     <string name="notif_title">Brainrot Brake is running</string>
     <string name="notif_text">Watching your scroll time — tap to launch on watch</string>
+    <string name="restore_notif">Restore notification</string>
+    <string name="restore_notif_done">Notification restored ✓</string>
+    <string name="open_watch_app">Open watch app</string>
+    <string name="open_watch_done">Launching on watch…</string>
 </resources>

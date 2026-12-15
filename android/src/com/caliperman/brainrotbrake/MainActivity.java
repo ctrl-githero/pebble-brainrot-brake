@@ -323,6 +323,20 @@ public class MainActivity extends Activity {
             recreate();
         });
         brake.addView(langBtn);
+        Button restoreNotifBtn = actionButton(getString(R.string.restore_notif), false);
+        restoreNotifBtn.setOnClickListener(v -> {
+            KeepAliveService.restoreNotification(this);
+            Toast.makeText(this, getString(R.string.restore_notif_done),
+                    Toast.LENGTH_SHORT).show();
+        });
+        brake.addView(restoreNotifBtn);
+        Button openWatchBtn = actionButton(getString(R.string.open_watch_app), false);
+        openWatchBtn.setOnClickListener(v -> {
+            WatchLauncher.launch(this, "companion-button");
+            Toast.makeText(this, getString(R.string.open_watch_done),
+                    Toast.LENGTH_SHORT).show();
+        });
+        brake.addView(openWatchBtn);
         brakeStatus = text("-", 14, TEXT, false);
         brake.addView(brakeStatus);
         root.addView(brake);
@@ -477,6 +491,8 @@ public class MainActivity extends Activity {
     @Override
     protected void onResume() {
         super.onResume();
+        // Opening the app auto-restores a swiped-away notification.
+        KeepAliveService.restoreNotification(this);
         handler.post(refresher);
     }
 

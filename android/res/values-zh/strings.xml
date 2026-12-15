@@ -51,4 +51,8 @@
     <string name="notif_channel">Brainrot Brake 保活</string>
     <string name="notif_title">Brainrot Brake 运行中</string>
     <string name="notif_text">盯着你的刷视频时长，点按在手表启动</string>
+    <string name="restore_notif">恢复通知</string>
+    <string name="restore_notif_done">通知已恢复 ✓</string>
+    <string name="open_watch_app">打开手表应用</string>
+    <string name="open_watch_done">正在手表启动…</string>
 </resources>
